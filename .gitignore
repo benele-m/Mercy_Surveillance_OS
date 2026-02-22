@@ -1,0 +1,15 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Local Data (Don't upload your snapshots!)
+mercy_data/
+*.csv
+*.jpg
+
+# YOLO models (GitHub has a 100MB limit; people should download their own)
+*.pt
+
+# OS specific
+.DS_Store
