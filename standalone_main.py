@@ -40,7 +40,7 @@ trackers = {}
 # Performance/Alert Settings
 SKIP_FRAMES = 3 
 frame_count = 0
-SPEED_LIMIT = 0.1 
+SPEED_LIMIT = 2.5 
 last_results = None
 
 try:
