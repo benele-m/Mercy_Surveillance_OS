@@ -1,4 +1,4 @@
-# Mercy Surveillance OS
+# Mercy Surveillance OS V1.0
 
 A minimalist, high-speed object tracking and speed detection app for Ubuntu.
 
